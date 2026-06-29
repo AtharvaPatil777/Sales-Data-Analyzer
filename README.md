@@ -20,25 +20,7 @@ A Python-based sales data analysis project that reads sales records from a CSV f
 
 ---
 
-## 📂 Project Structure
 
-Sales-Data-Analyzer/
-
-├── data/
-│ └── sales_data.csv
-
-├── notebook/
-│ └── ProjectSalesAnalyzer.ipynb
-
-├── images/
-
-├── README.md
-
-├── requirements.txt
-
-└── .gitignore
-
----
 
 ## 📊 Business Questions Solved
 
