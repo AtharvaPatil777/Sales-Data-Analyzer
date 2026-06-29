@@ -50,13 +50,13 @@ A Python-based sales data analysis project that reads sales records from a CSV f
 
 ## 📈 Sample Output
 
-Total Revenue : ₹26,529,151
+Total Revenue : ₹26662151
 
-Total Orders : 500
+Total Orders : 1000
 
-Highest Selling Product : Laptop
+TOtal quantity : 3129
 
-Highest Spending Customer : John Smith
+Highest Spending Customer : Priya Singh
 
 ---
 
